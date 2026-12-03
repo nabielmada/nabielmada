@@ -38,12 +38,7 @@
 </h2>
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=nabielmada&show_icons=true&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&icon_color=6C3AED&hide_border=true&border_radius=12" height="160" alt="GitHub Stats" />
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nabielmada&layout=compact&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&hide_border=true&border_radius=12" height="160" alt="Top Langs" />
-
-<br/><br/>
+<br/>
 
 <a href="https://git.io/streak-stats">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nabielmada&background=0d1117&stroke=1a1b4b&ring=6C3AED&fire=6C3AED&currStreakLabel=c9d1d9&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=8b949e&dates=8b949e&hide_border=true&border_radius=12" alt="Streak" />
