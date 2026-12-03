@@ -5,7 +5,6 @@
 <br/>
 
 <h2 align="center">
-<img src="https://img.shields.io/badge/-%E2%96%B2-1a1b4b?style=flat-square" height="20"/>
 &nbsp;HACKATHON PARTICIPANTS
 </h2>
 
@@ -33,7 +32,6 @@
 <br/>
 
 <h2 align="center">
-<img src="https://img.shields.io/badge/-%E2%97%86-1a1b4b?style=flat-square" height="20"/>
 &nbsp;GITHUB ANALYTICS
 </h2>
 
